@@ -1,6 +1,6 @@
 cask "comfy-desktop" do
-  version "1.1.9,2611063zxyb71c9"
-  sha256 "20858127681490eb6310a050028209f3714470879a6af416a7921ce8da741037"
+  version "1.2.4,261204psfv9snyb"
+  sha256 "5d561c70bb3ac6211f204b206fea691ce869f0d4c053e359e8795adbe89c34cf"
 
   url "https://download.todesktop.com/241012ess7yxs0e/Comfy%20Desktop%20#{version.csv.first}%20-%20Build%20#{version.csv.second}-arm64-mac.zip"
   name "Comfy Desktop"
@@ -22,7 +22,7 @@ cask "comfy-desktop" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Comfy Desktop.app"
 
