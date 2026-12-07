@@ -1,10 +1,9 @@
 cask "markdown-zen" do
   version "0.1.0"
-  sha256 "5286a1ca34403d6930b1af38aa0623245ea52d3fc03916cb4d9dd5acef547032"
+  sha256 "162d37379424c8d54c576a70bc42a056bf2524d04b48fd9528c4933d329c5882"
 
-  url "https://github.com/garrett-he/markdown-zen/releases/download/v#{version}/Markdown.View_#{version}_aarch64.dmg"
+  url "https://github.com/garrett-he/markdown-zen/releases/download/v#{version}/Markdown.Zen_#{version}_aarch64.dmg"
   name "Markdown Zen"
-  name "Markdown View"
   desc "Read-only Markdown viewer with KaTeX and Mermaid support"
   homepage "https://github.com/garrett-he/markdown-zen"
 
@@ -16,13 +15,13 @@ cask "markdown-zen" do
   depends_on arch: :arm64
   depends_on :macos
 
-  app "Markdown View.app"
+  app "Markdown Zen.app"
 
   zap trash: [
-    "~/Library/Caches/com.garrett.markdown-view",
-    "~/Library/Caches/markdown-view",
-    "~/Library/Preferences/com.garrett.markdown-view.plist",
-    "~/Library/WebKit/com.garrett.markdown-view",
-    "~/Library/WebKit/markdown-view",
+    "~/Library/Caches/com.garrett.markdown-zen",
+    "~/Library/Caches/markdown-zen",
+    "~/Library/Preferences/com.garrett.markdown-zen.plist",
+    "~/Library/WebKit/com.garrett.markdown-zen",
+    "~/Library/WebKit/markdown-zen",
   ]
 end
