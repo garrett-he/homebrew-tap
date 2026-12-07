@@ -1,6 +1,6 @@
 cask "jianying" do
-  version "11.8.0.13482"
-  sha256 "56f857a4612659117d0cb4d0eb33820deb5d10872011dfcc06954e4378082349"
+  version "11.9.3.13630"
+  sha256 "26ffb07eac751c488ff028864ba59c911cdbd911e2891da79f04e509f1d984d8"
 
   url "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_#{version.dots_to_underscores}_jianyingpro_0_creatortool_nosandbox.dmg"
   name "Jianying Pro"
