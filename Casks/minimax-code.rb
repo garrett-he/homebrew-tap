@@ -1,9 +1,9 @@
 cask "minimax-code" do
   arch arm: "-arm64"
 
-  version "3.1.23"
-  sha256 arm:   "840ea025e7fbb41069f97ea359f8eb6aad0e56088ab713f96378eae5094e9f9b",
-         intel: "24db8ff33c52ecce2f25729dc3b9b258881517478fd40109162227584f3199b6"
+  version "3.1.24"
+  sha256 arm:   "950dbbc06fdea52cdc70ae9257afe107157781bac9304e31e8ea144fa0e66b2e",
+         intel: "f78e813f02dfa7e12c6410408ece64ec01c6b1945c7eaa8ff5fc3c1685c09b78"
 
   url "https://filecdn.minimax.chat/public/minimax-agent-prod/release/MiniMax%20Code-#{version}#{arch}.dmg"
   name "MiniMax Code"
