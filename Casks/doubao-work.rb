@@ -1,6 +1,6 @@
 cask "doubao-work" do
-  version "2.37.7"
-  sha256 "610b0baa001f69e383bc3da81f597c55663adbff1448bbd3396b4e8645cbf103"
+  version "2.39.25"
+  sha256 "b30f27e8d6803f9494748504011ce33c9d01563764199f1e791aba86f20923fb"
 
   url "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/#{version}/DoubaoWork_universal_#{version}.dmg"
   name "Doubao Work"
