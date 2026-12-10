@@ -17,7 +17,7 @@ cask "kimi-desktop" do
 
   auto_updates true
   conflicts_with cask: "kimi"
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Kimi Installer.app/Contents/Helpers/Kimi.app"
 
@@ -28,9 +28,9 @@ cask "kimi-desktop" do
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.moonshot.kimichat.sfl*",
     "~/Library/Application Support/kimi",
     "~/Library/Application Support/kimi-desktop",
-    "~/Library/Caches/KimiAppCache",
     "~/Library/Caches/com.moonshot.kimichat",
     "~/Library/Caches/kimi-desktop-updater",
+    "~/Library/Caches/KimiAppCache",
     "~/Library/Containers/com.moonshot.kimichat.share",
     "~/Library/HTTPStorages/com.moonshot.kimichat",
     "~/Library/Logs/kimi-desktop",
